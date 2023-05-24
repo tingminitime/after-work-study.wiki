@@ -1,6 +1,6 @@
 ## 分支命名規則
 
-- `master`：主分支，用於發佈正式的穩定版本。
+- `main`：主分支，用於發佈正式的穩定版本。
 - `develop`：開發分支，用於整合各個功能分支的開發成果。
 - `feature/<feature-name>`：功能分支，用於開發新功能。
 - `bugfix/<bugfix-name>`：修復分支，用於修復錯誤或問題。
@@ -12,7 +12,7 @@
 必須合併回以下分支：
 `develop`
 分支命名規範：
-anything except `master`, `develop`, `release-*`, `bugfix-*`, or `hotfix-*`
+anything except `main`, `develop`, `release-*`, `bugfix-*`, or `hotfix-*`
 
 創建一個開發功能分支
 ```
@@ -48,9 +48,9 @@ $ git tag -a 1.2
 
 ### Hotfix branches 
 從以下分支分支出：
-`master`
+`main`
 必須合併回以下分支：
-`develop` and `master`
+`develop` and `main`
 分支命名規範：
 `hotfix-*`
 
@@ -61,10 +61,11 @@ $ git tag -a 1.2
 
 在這個專案中，我們遵循以下開發流程：
 
-1. 從 `develop` 分支切出一個新的功能分支，從 `master`分支切出一個新的修復分支。
+1. 從 `develop` 分支切出一個新的功能分支，從 `main`分支切出一個新的修復分支。
 2. 在功能分支或修復分支上進行開發和修改。
 3. 確保代碼正確且通過測試。
 4. 合併功能分支或修復分支到 `develop` 分支。
-5. 定期將 `develop` 分支合併到 `master` 分支，並發佈新的正式版本。
+5. 發的 PR 可以在後面加註對應 issue number
+6. 定期將 `develop` 分支合併到 `master` 分支，並發佈新的正式版本。
 
 請記得在進行任何分支操作之前，先更新本地的遠端分支，以確保最新的變更同步到本地。
